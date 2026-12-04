@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>We moved · Brussels Pedestrian Network</title>
+<link rel="canonical" href="https://sidewalkqa.github.io/brussels/">
+<noscript><meta http-equiv="refresh" content="5; url=https://sidewalkqa.github.io/brussels/"></noscript>
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #f4f5f6; color: #1f2328; font: 16px/1.5 system-ui, sans-serif; }
+  main { max-width: 34rem; margin: 1.5rem; padding: 2rem; background: #fff; border: 1px solid #d4d6d9; border-radius: 8px; }
+  h1 { margin: 0 0 1rem; font-size: 1.5rem; }
+  p { margin: 0 0 .75rem; }
+  .other { color: #6b7077; }
+  a.go { display: inline-block; margin-top: .75rem; padding: .6rem 1rem; background: #2d8a4e; color: #fff; border-radius: 6px; text-decoration: none; word-break: break-all; }
+  .small { margin-top: 1rem; font-size: .85rem; color: #6b7077; }
+</style>
+</head>
+<body>
+<main>
+  <h1>We moved</h1>
+  <p>Brussels Pedestrian Network now lives at a new address.</p>
+  <p class="other" lang="fr">Brussels Pedestrian Network a déménagé à une nouvelle adresse.</p>
+  <p class="other" lang="nl">Brussels Pedestrian Network is verhuisd naar een nieuw adres.</p>
+  <a class="go" id="go" href="https://sidewalkqa.github.io/brussels/">sidewalkqa.github.io/brussels</a>
+  <p class="small">Please update your bookmarks. You will be redirected in <span id="sec">5</span> s.</p>
+</main>
+<script>
+  (function () {
+    var base = "https://sidewalkqa.github.io/brussels/";
+    var path = location.pathname.replace(/^\/Brussels-Pedestrian-Network\/?/i, "");
+    var target = base + path + location.search + location.hash;
+    var link = document.getElementById("go");
+    link.href = target;
+    var left = 5;
+    var sec = document.getElementById("sec");
+    var timer = setInterval(function () {
+      left -= 1;
+      sec.textContent = left;
+      if (left <= 0) {
+        clearInterval(timer);
+        location.replace(target);
+      }
+    }, 1000);
+  })();
+</script>
+</body>
+</html>
